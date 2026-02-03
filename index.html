@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>リンク順次オープン スクリプト</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+        }
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            cursor: pointer;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        .warning {
+            color: red;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>リンク順次オープン スクリプト</h1>
+    <p>以下のボタンをクリックすると、設定されたリンクが新しいタブで順次開かれます。</p>
+    <p class="warning">
+        **重要:** ブラウザのポップアップブロッカーにより、処理がブロックされる可能性があります。<br>
+        このページに対してポップアップを許可してください。
+    </p>
+    
+    <!-- ボタンをクリックすることで、ブラウザがユーザー操作とみなし、ポップアップを許可しやすくなります -->
+    <button onclick="openLinksSequentially(linksToOpen)">リンクを開く処理を開始</button>
+
+    <!-- 作成したJavaScriptファイルを読み込みます -->
+    <script src="open_links_script.js"></script>
+</body>
+</html>
